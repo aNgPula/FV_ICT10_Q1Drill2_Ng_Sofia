@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Student Profile</title>
+    
+    <style>
+
+        body{
+            font-family: 'Lucida Sans';
+            background-image: linear-gradient(rgb(122, 188, 255), rgb(255, 240, 198));
+        }
+
+        #Profile{
+        width:650px;
+		padding: 30px;
+		margin: auto;
+		background-color: rgb(145, 204, 255);
+		box-shadow: 5px 6px 20px rgba(190, 222, 255, 1);
+        justify-content: center;
+        margin-bottom: 70px;
+        margin-top: 70px;
+        }
+
+        h1{
+            color: rgb(255, 241, 201)
+        }
+
+        h4{
+            color: rgb(255, 251, 240)
+        }
+
+        #nam{
+            background-image: linear-gradient(to right, rgb(187, 221, 255), rgb(255, 248, 227));
+        }
+
+        #age{
+            background-image: linear-gradient(to right, rgb(187, 221, 255), rgb(255, 248, 227));
+        }
+
+        #sch{
+            background-image: linear-gradient(to right, rgb(187, 221, 255), rgb(255, 248, 227));
+        }
+
+        #ScProf{
+            background-color: rgb(255, 248, 227);
+            font-family: Arial;
+            color: rgb(50, 58, 141)
+        }
+
+    </style>
+</head>
+<body>
+
+<div id="Profile">
+<center>
+<h1>Multi-line String Student Profile</h1>
+</center>
+<br>
+<h4>Name:</h4>
+<input type="text" id="nam" placeholder="Enter name here!">
+<br>
+<h4>Age:</h4>
+<input type="text" id="age" placeholder="Enter age here!">
+<br>
+<h4>School:</h4>
+<input type="text" id="sch" placeholder="Enter school name here!">
+<br><br>
+<button type="submit" py-click="gen_msg" class="btn btn-primary">GENERATE</button>
+<br><br>
+<pre type="text" id="ScProf"></pre>
+</div>
+
+<!-- Python Script thing here -->
+<py-config>
+    [[fetch]]
+    files=["main.py"]
+</py-config>
+<script type="py" src="main.py"></script>
+
+<!-- Reference:
+ 
+ ! airplane tickets !. Q3Quiz2. (n.d.). https://angpula.github.io/FV_ICT9Ruby_Q3Quiz2_Ng_Sofia/ 
+-->
+</body>
+</html>
